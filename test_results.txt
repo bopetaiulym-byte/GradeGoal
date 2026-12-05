@@ -1,0 +1,27 @@
+test_boundaries (test_gradegoal.TestLetterGrades.test_boundaries) ... ok
+test_out_of_range_total (test_gradegoal.TestLetterGrades.test_out_of_range_total) ... ok
+test_done_course (test_gradegoal.TestNeededScore.test_done_course) ... ok
+test_impossible (test_gradegoal.TestNeededScore.test_impossible) ... ok
+test_needed_normal_case (test_gradegoal.TestNeededScore.test_needed_normal_case) ... ok
+test_secured (test_gradegoal.TestNeededScore.test_secured) ... ok
+test_weights_must_add_to_100 (test_gradegoal.TestNeededScore.test_weights_must_add_to_100) ... ok
+test_earned_points (test_gradegoal.TestPoints.test_earned_points) ... ok
+test_max_possible (test_gradegoal.TestPoints.test_max_possible) ... ok
+test_remaining_weight (test_gradegoal.TestPoints.test_remaining_weight) ... ok
+test_gpa_is_credit_weighted (test_gradegoal.TestRiskAndProjection.test_gpa_is_credit_weighted) ... ok
+test_green (test_gradegoal.TestRiskAndProjection.test_green) ... ok
+test_projected_total_keeps_current_average (test_gradegoal.TestRiskAndProjection.test_projected_total_keeps_current_average) ... ok
+test_red (test_gradegoal.TestRiskAndProjection.test_red) ... ok
+test_yellow (test_gradegoal.TestRiskAndProjection.test_yellow) ... ok
+test_round_trip (test_gradegoal.TestSaveLoad.test_round_trip) ... ok
+test_binary_search_found (test_gradegoal.TestSortAndSearch.test_binary_search_found) ... ok
+test_binary_search_not_found (test_gradegoal.TestSortAndSearch.test_binary_search_not_found) ... ok
+test_sort_most_urgent_first (test_gradegoal.TestSortAndSearch.test_sort_most_urgent_first) ... ok
+test_empty_course_name_is_rejected (test_gradegoal.TestValidation.test_empty_course_name_is_rejected) ... ok
+test_negative_weight_is_rejected (test_gradegoal.TestValidation.test_negative_weight_is_rejected) ... ok
+test_score_above_100_is_rejected (test_gradegoal.TestValidation.test_score_above_100_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.003s
+
+OK
